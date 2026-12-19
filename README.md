@@ -1,0 +1,16 @@
+<p align="center"><img src="assets/ui/banner.jpg" width="100%" alt="Lineajes Race"></p>
+
+<h1 align="center">Lineajes Race</h1>
+
+<p align="center"><b>Guía de razas del mod para Valheim · Race guide for the Valheim mod</b></p>
+
+<table align="center"><tr>
+<td align="center" width="50%"><a href="es/README.md"><h2>🇪🇸 Español</h2></a>Razas, estadísticas, habilidades, pasivas, minijuegos e historia.</td>
+<td align="center" width="50%"><a href="en/README.md"><h2>🇬🇧 English</h2></a>Races, stats, abilities, passives, minigames and lore.</td>
+</tr></table>
+
+<p align="center">
+<a href="https://discord.gg/vMRwKGm5r7">Discord</a> · <a href="https://discord.gg/qNvuzeFR7n">SUNNFJORDHEIM</a>
+</p>
+
+<p align="center"><sub>Mod por Azathoth · Valores predeterminados de la versión actual del mod / Default values from the current mod version</sub></p>
