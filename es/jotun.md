@@ -58,7 +58,9 @@ El más duro de todos: arroja peñascos, tala árboles como nadie y carga tronco
 
 <a name="variant-krigen"></a>
 
-### <img src="../assets/icons/JotunIcon.png" width="32" align="top" alt=""> Krigen
+### <img src="../assets/icons/KrigenIcon.png" width="32" align="top" alt=""> Krigen
+
+<img src="../assets/portraits/krigen.jpg" width="100%" alt="Krigen">
 
 Comparte las estadísticas, las resistencias y el Peñasco primordial del Jotun, con progreso por jefes. No tiene Leñador gigante. *(Razas de Valheim)*
 

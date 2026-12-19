@@ -72,7 +72,9 @@ Racial Fuling: same stats, fortune gifts and lockpicks as the Goblin, in the Val
 
 <a name="variant-goblinhumanoid"></a>
 
-### <img src="../assets/icons/GoblinIcon.png" width="32" align="top" alt=""> Humanoid Goblin
+### <img src="../assets/icons/GoblinHumanoidIcon.png" width="32" align="top" alt=""> Humanoid Goblin
+
+<img src="../assets/portraits/goblinhumanoid.jpg" width="100%" alt="Humanoid Goblin">
 
 > *Humanoid Goblins, whom many call half-goblins, were born from old pacts between the goblin clans and the peoples of the meadows. Taller and more upright than their cave-dwelling cousins, they walk among humans without drawing much attention, yet they keep the quick fingers, the nose for gold and the cunning of their goblin blood. They do not call themselves half-breeds: they say they inherited the best of both worlds.*
 

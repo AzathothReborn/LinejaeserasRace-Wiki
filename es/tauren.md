@@ -53,7 +53,9 @@ Tanque cuerpo a cuerpo que aturde en área y arrolla todo lo que tiene delante.
 
 <a name="variant-minotauro"></a>
 
-### <img src="../assets/icons/TaurenIcon.png" width="32" align="top" alt=""> Minotauro
+### <img src="../assets/icons/MinotaurIcon.png" width="32" align="top" alt=""> Minotauro
+
+<img src="../assets/portraits/minotauro.jpg" width="100%" alt="Minotauro">
 
 > *Los Minotauros son la rama más cercana a los hombres entre los pueblos de cuernos. Más bajos y de cuerpo más humano que los Tauren, dejaron hace siglos las llanuras salvajes para levantar aldeas, forjar acero y comerciar con los pueblos de Midgard. Conservan la fuerza y la terquedad de su sangre, pero la templan con disciplina y costumbres casi humanas: donde un Tauren embiste, un Minotauro primero negocia... y después embiste.*
 

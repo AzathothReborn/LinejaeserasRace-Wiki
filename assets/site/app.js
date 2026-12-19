@@ -7,7 +7,7 @@
     es: {
       navHome: "Inicio", navRaces: "Razas", navCompare: "Comparar",
       footNote: "Valores predeterminados del mod. Cada servidor puede cambiarlos en su configuración; el compendio del juego muestra los valores reales de tu personaje.",
-      footMade: "Mod por",
+      footMade: "Mod por", footGet: "Descarga el mod en", visits: "visitas", dlTitle: "Descargar",
       catValheim: "Razas de Valheim", catAdapted: "Razas adaptadas", catDev: "En desarrollo",
       heroTitle: "Códice de razas",
       heroText: "Juega Valheim como un orco, un elfo, un draenei, un enano, un tauren, un eterno, un licántropo y mucho más. Cada linaje trae su aspecto, sus estadísticas, resistencias, pasivas, habilidades y, varios, un minijuego propio. Casi todo mejora a medida que derrotas a los jefes.",
@@ -33,7 +33,7 @@
     en: {
       navHome: "Home", navRaces: "Races", navCompare: "Compare",
       footNote: "Default mod values. Each server can change them in its config; the in-game compendium shows your character's real values.",
-      footMade: "Mod by",
+      footMade: "Mod by", footGet: "Get the mod on", visits: "visits", dlTitle: "Download",
       catValheim: "Valheim races", catAdapted: "Adapted races", catDev: "In development",
       heroTitle: "Race codex",
       heroText: "Play Valheim as an orc, an elf, a draenei, a dwarf, a tauren, an eternal, a werewolf and much more. Every lineage brings its own look, stats, resistances, passives, abilities and, for several, a minigame of its own. Almost everything gets better as you defeat the bosses.",
@@ -81,6 +81,42 @@
     return out;
   })();
 
+  var DL = [["Thunderstore", "https://thunderstore.io/c/valheim/p/AzathothR/LinejaeserasRace/"],
+            ["Nexus Mods", "https://www.nexusmods.com/valheim/mods/3395"],
+            ["Hexium", "https://valheim.hexium.gg/mods/AzathothR/LinejaeserasRace"]];
+
+  // ------------------------------------------------------------------ visitas (GoatCounter)
+  var GC = "https://azathothreborn.goatcounter.com";
+  var lastPath = null, gcTries = 0;
+  function pagePath() {
+    var p = location.hash.replace(/^#\/?/, "").split("/");
+    var key = p[0] === "race" && p[1] ? "race/" + p[1] : (p[0] === "compare" ? "compare" : "");
+    return location.pathname + "#/" + key;
+  }
+  function track() {
+    var path = pagePath();
+    if (path === lastPath) return;
+    var gc = window.goatcounter;
+    if (gc && typeof gc.count === "function") { lastPath = path; try { gc.count({ path: path }); } catch (e) { } }
+    else if (gcTries++ < 20) setTimeout(track, 500);
+  }
+  function showVisits() {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("GET", GC + "/counter/TOTAL.json");
+      x.onload = function () {
+        if (x.status !== 200) return;
+        try {
+          var n = JSON.parse(x.responseText).count;
+          if (!n) return;
+          document.getElementById("visitsN").textContent = n;
+          document.getElementById("visits").hidden = false;
+        } catch (e) { }
+      };
+      x.send();
+    } catch (e) { }
+  }
+
   function iconEl(e, cls) {
     if (e.icon) return '<img class="' + (cls || "") + '" src="' + e.icon + '" alt="" loading="lazy">';
     return '<span class="ph ' + (cls || "") + '" style="--c:' + e.color + '">' + esc(L(e).name.charAt(0)) + "</span>";
@@ -120,7 +156,10 @@
     var picks = ["tauren", "draenei", "green-orc", "niflborn", "drow", "jotun", "tiefling", "high-elf"];
     var h = '<section class="hero-home"><div class="strip">' + picks.map(function (id) {
       return '<img src="' + BY[id].portrait + '" alt="" style="object-position:12% 30%">';
-    }).join("") + '</div><div class="txt"><h1>' + t("heroTitle") + "</h1><p>" + t("heroText") + "</p></div></section>";
+    }).join("") + '</div><div class="txt"><h1>' + t("heroTitle") + "</h1><p>" + t("heroText") + "</p>" +
+      '<div class="dl"><span>' + t("dlTitle") + "</span>" + DL.map(function (d) {
+        return '<a href="' + d[1] + '" target="_blank" rel="noopener">' + d[0] + "</a>";
+      }).join("") + "</div></div></section>";
     h += '<div class="sec-title"><h2>' + t("pick") + "</h2><small>" + t("pickSub") + "</small></div>";
     [["valheim", t("catValheim")], ["adapted", t("catAdapted")], ["dev", t("catDev")]].forEach(function (g) {
       var list = ORDER.map(function (id) { return BY[id]; }).filter(function (e) { return g[0] === "dev" ? e.minor : (!e.minor && e.cat === g[0]); });
@@ -319,6 +358,7 @@
     else renderHome();
     var a = document.querySelector('[data-nav="' + navOn + '"]'); if (a) a.classList.add("on");
     if (scroll) window.scrollTo({ top: 0, behavior: "smooth" });
+    track();
   }
   Array.prototype.forEach.call(document.querySelectorAll(".flag"), function (b) {
     b.addEventListener("click", function () {
@@ -330,4 +370,5 @@
   window.addEventListener("hashchange", function () { route(true); });
   applyStatic();
   route(false);
+  showVisits();
 })();

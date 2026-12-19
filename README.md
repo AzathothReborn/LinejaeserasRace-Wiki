@@ -11,8 +11,10 @@
 <td align="center" width="50%"><a href="en/README.md"><h2>🇬🇧 English</h2></a>Races, stats, abilities, passives, minigames and lore.</td>
 </tr></table>
 
+<p align="center"><b>⬇️ Descargar · Download:</b> <a href="https://thunderstore.io/c/valheim/p/AzathothR/LinejaeserasRace/">Thunderstore</a> · <a href="https://www.nexusmods.com/valheim/mods/3395">Nexus Mods</a> · <a href="https://valheim.hexium.gg/mods/AzathothR/LinejaeserasRace">Hexium</a></p>
+
 <p align="center">
-<a href="https://discord.gg/vMRwKGm5r7">💬 Discord</a>
+<a href="https://discord.gg/vMRwKGm5r7">💬 Discord</a> · <a href="https://ko-fi.com/azart71734">☕ Ko-fi</a>
 </p>
 
 <p align="center"><sub>Mod por Azathoth · Valores predeterminados de la versión actual del mod / Default values from the current mod version</sub></p>

@@ -64,7 +64,9 @@ Water warrior: swims tirelessly, dives, slows enemies with slime and fights best
 
 <a name="variant-naga"></a>
 
-### <img src="../assets/icons/MyrmidonIcon.png" width="32" align="top" alt=""> Naga
+### <img src="../assets/icons/NagaIcon.png" width="32" align="top" alt=""> Naga
+
+<img src="../assets/portraits/naga.jpg" width="100%" alt="Naga">
 
 > *The Nagas are a serpentine lineage born in sunken temples and dark seas. Where other peoples have legs, they carry a mighty serpent tail that drives them beneath the waves and keeps them steady on land. They guard drowned kingdoms and forgotten oaths, patient and cold as the deep waters.*
 

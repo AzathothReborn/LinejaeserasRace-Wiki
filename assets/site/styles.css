@@ -43,6 +43,14 @@ code{background:#2a221a;border:1px solid var(--line);border-radius:5px;padding:0
 .flag.on{opacity:1;border-color:var(--gold);background:#2c2319}
 .discord{color:var(--ink);text-decoration:none;font-weight:700;padding:6px 14px;border-radius:999px;background:#5865F2}
 .discord:hover{filter:brightness(1.1)}
+.kofi{color:#1b1209;text-decoration:none;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--gold);white-space:nowrap}
+.kofi:hover{filter:brightness(1.08)}
+.hero-home .dl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}
+.hero-home .dl span{font:15px var(--head);color:var(--gold);letter-spacing:.04em;margin-right:4px}
+.hero-home .dl a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95em;padding:7px 14px;border-radius:999px;border:1px solid var(--gold2);background:rgba(16,13,10,.55)}
+.hero-home .dl a:hover{border-color:var(--gold);color:var(--gold)}
+.foot .visits{margin-top:8px;color:var(--ink)}
+.foot .visits b{color:var(--gold);font-variant-numeric:lining-nums tabular-nums}
 
 /* ---------- layout ---------- */
 .layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;max-width:1360px;margin:0 auto;padding:24px 22px 40px}
@@ -236,5 +244,6 @@ table.cmp{width:100%;border-collapse:collapse;min-width:860px;background:var(--p
   .brand span{font-size:18px}
   .mainnav{order:3;width:100%;margin:0;justify-content:center}
   .discord{display:none}
+  .kofi{padding:6px 10px}
   .stats .row{grid-template-columns:78px minmax(0,1fr) 64px}
 }

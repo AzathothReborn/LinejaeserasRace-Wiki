@@ -64,7 +64,9 @@ Guerrero del agua: nada sin cansarse, bucea, frena con baba y pelea mejor en su 
 
 <a name="variant-naga"></a>
 
-### <img src="../assets/icons/MyrmidonIcon.png" width="32" align="top" alt=""> Naga
+### <img src="../assets/icons/NagaIcon.png" width="32" align="top" alt=""> Naga
+
+<img src="../assets/portraits/naga.jpg" width="100%" alt="Naga">
 
 > *Las Nagas son un linaje serpentino nacido en templos hundidos y mares oscuros. Donde otros pueblos tienen piernas, ellas llevan una poderosa cola de serpiente que las impulsa bajo las olas y las sostiene firmes en tierra. Custodian reinos sumergidos y juramentos olvidados, pacientes y frías como las aguas profundas.*
 

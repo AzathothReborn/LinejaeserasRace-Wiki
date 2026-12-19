@@ -53,7 +53,9 @@ Melee tank that stuns in an area and runs over everything in front of it.
 
 <a name="variant-minotauro"></a>
 
-### <img src="../assets/icons/TaurenIcon.png" width="32" align="top" alt=""> Minotaur
+### <img src="../assets/icons/MinotaurIcon.png" width="32" align="top" alt=""> Minotaur
+
+<img src="../assets/portraits/minotauro.jpg" width="100%" alt="Minotaur">
 
 > *Minotaurs are the branch of the horned peoples closest to mankind. Shorter and more human in build than the Tauren, they left the wild plains centuries ago to raise villages, forge steel and trade with the peoples of Midgard. They keep the strength and stubbornness of their blood, but temper it with discipline and almost human customs: where a Tauren charges, a Minotaur negotiates first... and then charges.*
 

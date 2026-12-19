@@ -58,7 +58,9 @@ The toughest of all: hurls boulders, fells trees like no one else and carries lo
 
 <a name="variant-krigen"></a>
 
-### <img src="../assets/icons/JotunIcon.png" width="32" align="top" alt=""> Krigen
+### <img src="../assets/icons/KrigenIcon.png" width="32" align="top" alt=""> Krigen
+
+<img src="../assets/portraits/krigen.jpg" width="100%" alt="Krigen">
 
 Shares the Jotun's stats, resistances and Primordial Boulder, with boss progression. It does not get Giant Lumberjack. *(Valheim races)*
 

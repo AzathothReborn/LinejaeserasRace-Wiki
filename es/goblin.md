@@ -72,7 +72,9 @@ Fuling racial: mismas estadísticas, dones de fortuna y ganzúas que el Goblin, 
 
 <a name="variant-goblinhumanoid"></a>
 
-### <img src="../assets/icons/GoblinIcon.png" width="32" align="top" alt=""> Goblin Humanoide
+### <img src="../assets/icons/GoblinHumanoidIcon.png" width="32" align="top" alt=""> Goblin Humanoide
+
+<img src="../assets/portraits/goblinhumanoid.jpg" width="100%" alt="Goblin Humanoide">
 
 > *Los Goblins Humanoides, a quienes muchos llaman semigoblins, nacieron de viejos pactos entre los clanes goblin y los pueblos de las praderas. Más altos y erguidos que sus primos de las cuevas, caminan entre humanos sin llamar tanto la atención, pero conservan intactos los dedos rápidos, el olfato para el oro y la astucia de su sangre goblin. Ellos no se consideran mestizos: dicen que heredaron lo mejor de ambos mundos.*
 
