@@ -108,7 +108,7 @@
         if (x.status !== 200) return;
         try {
           var n = JSON.parse(x.responseText).count;
-          if (!n) return;
+          if (!n || n === "0") return;
           document.getElementById("visitsN").textContent = n;
           document.getElementById("visits").hidden = false;
         } catch (e) { }
