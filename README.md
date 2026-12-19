@@ -10,7 +10,7 @@
 </tr></table>
 
 <p align="center">
-<a href="https://discord.gg/vMRwKGm5r7">Discord</a> · <a href="https://discord.gg/qNvuzeFR7n">SUNNFJORDHEIM</a>
+<a href="https://discord.gg/vMRwKGm5r7">💬 Discord</a>
 </p>
 
 <p align="center"><sub>Mod por Azathoth · Valores predeterminados de la versión actual del mod / Default values from the current mod version</sub></p>
