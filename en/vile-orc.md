@@ -30,7 +30,7 @@ Steals life, stores fel energy and spends it to heal or explode in fire.
 ## ⚔️ Abilities
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_OrcovilAbsorbIcon.png" width="56" alt=""></td><td><b>Corruption Absorption</b> &nbsp;<kbd>V</kbd><br>Spends 50 energy and heals 20% of your missing health (+2% per boss), capped at 50 (+8.5 per boss). 35 s cooldown (–1.4 s per boss).</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_OrcovilAbsorbIcon.png" width="56" alt=""></td><td><b>Corruption Absorption</b> &nbsp;<kbd>V</kbd><br>You open your claws and pull the corruption into your chest: spends 50 energy and heals 20% of your missing health (+2% per boss), capped at 50 (+8.5 per boss). 35 s cooldown (–1.4 s per boss).</td></tr>
 <tr><td width="68" align="center"><img src="../assets/icons/LNE_OrcovilEruptionIcon.png" width="56" alt=""></td><td><b>Fel Eruption</b> &nbsp;<kbd>H</kbd> &nbsp;<sub>🔓 The Elder</sub><br>Spends 100 energy: a 360° blast of fire, spirit and burn in 6.5 m (+0.5 m per boss). 60 s cooldown (–4 s per boss). Hits players only with mutual PvP.</td></tr>
 </table>
 
@@ -44,7 +44,7 @@ Steals life, stores fel energy and spends it to heal or explode in fire.
 ## 🎲 Minigames and mechanics
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_TamborIcon.png" width="56" alt=""></td><td><b>War Drum (minigame)</b><br>Crafted at a level 2 workbench (4 deer hide, 8 wood and 4 leather scraps) and never breaks. Use it from the hotbar: the drum appears and you play a random rhythm with <b>E / click / space</b> as each note reaches the skin. At the end a 10 m ring of fire opens: you and the players inside get +5% damage and +15% stamina regeneration for 90 s with a perfect song. Each boss adds +1.25% damage, +3.1% stamina, +11 s and +2.5 m (with 8 bosses: +15%, +40%, 180 s and 30 m). 240 s between songs (30 s if it goes off-key). Command <code>lnetambor</code>.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_TamborIcon.png" width="56" alt=""></td><td><b>War Drum (minigame)</b><br>Crafted at a level 2 workbench (4 deer hide, 8 wood and 4 leather scraps) and never breaks. Use it from the hotbar: the drum appears and you strike with <b>E / click / space</b> as each note reaches the skin. The song has 3 parts that speed up and a two-handed finale; each part is picked at random from 4 rhythms (March, Gallop, Call and Storm): 64 combinations, never the same one twice in a row, and every boss makes it 3% faster. At the end a 10 m ring of fire opens: you and the players inside get +5% damage and +15% stamina regeneration for 90 s with a perfect song. Each boss adds +1.25% damage, +3.1% stamina, +11 s and +2.5 m (with 8 bosses: +15%, +40%, 180 s and 30 m). 240 s between songs (30 s if it goes off-key). Command <code>lnetambor</code>.</td></tr>
 </table>
 
 ## 👑 Boss progression

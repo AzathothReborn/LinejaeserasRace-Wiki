@@ -43,18 +43,24 @@ Mago de rayo: proyectiles cargados y barreras que también protegen a su grupo.
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Quiebre arcano</b><br>Si vacías la reserva quedas vulnerable 4 s y recibes +10% de daño.</td></tr>
 </table>
 
+## 🎲 Minijuegos y mecánicas
+
+<table>
+<tr><td width="68" align="center"><b>✦</b></td><td><b>Secuencia arcana (minijuego)</b><br><b>B</b> fuera de combate (de pie y sin enemigos alerta a 12 m): canalizas con el orbe en la mano y 4 runas (W arriba, A izquierda, D derecha, S abajo; también las flechas) se encienden en un orden al azar que tienes que repetir; tu mano hace el gesto de cada runa. Son 3 runas al inicio y hasta 7 con los jefes, y se muestran más rápido. <b>Q</b> en cualquier momento = ritual rápido (+10% de daño del Proyectil arcano); entera = completa (+20%); entera con cada runa en menos de 1 s = perfecta (+30%). Equivocarte o tardar 3,5 s la rompe y esperas 30 s. Cuesta 20 de eitr. Las runas duran 25 min y mientras tanto el Proyectil (y su carga) cuesta +30% de eitr; la Barrera no cambia. Mantén <b>B</b> 1 s para disiparlas; se pierden al morir. Comando <code>lnesecuencia</code>.</td></tr>
+</table>
+
 ## 👑 Progresión por jefes
 
 | # | Jefe | Qué gana |
 |:-:|---|---|
 | 1 | **Eikthyr** | Más reserva y eficiencia. |
-| 2 | **El Sabio** | Barrera arcana [H]. |
+| 2 | **El Sabio** | Barrera arcana [H] y Secuencia arcana de 4 runas. |
 | 3 | **Tuétano** | El proyectil explota en área. |
-| 4 | **Moder** | Más reserva y barrera. |
+| 4 | **Moder** | Más reserva y barrera; Secuencia de 5 runas. |
 | 5 | **Yagluth** | Barrera compartida y 2 objetivos. |
-| 6 | **La Reina** | Más reserva y barrera. |
+| 6 | **La Reina** | Más reserva y barrera; Secuencia de 6 runas. |
 | 7 | **Fader** | Más reserva y barrera. |
-| 8 | **Deep North** | Reserva 50, –20% de eitr y barrera 330. |
+| 8 | **Deep North** | Reserva 50, –20% de eitr, barrera 330 y Secuencia de 7 runas. |
 
 ---
 

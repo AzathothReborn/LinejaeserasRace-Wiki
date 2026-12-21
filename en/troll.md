@@ -30,7 +30,7 @@ Heals on its own, marks its prey, goes into a frenzy and throws axes that come b
 ## ⚔️ Abilities
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_TrollFrenzyIcon.png" width="56" alt=""></td><td><b>Frenzy</b> &nbsp;<kbd>H</kbd><br>Charges to 100 by hitting with bows, spears and axes. When used: +15% attack speed and –15% attack stamina for 8 s (+0.5 s per boss). 35 s cooldown.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_TrollFrenzyIcon.png" width="56" alt=""></td><td><b>Frenzy</b> &nbsp;<kbd>H</kbd><br>Charges to 100 by hitting with bows, spears and axes. When used you beat your chest and roar with your arms raised: +15% attack speed and –15% attack stamina for 8 s (+0.5 s per boss). 35 s cooldown.</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Throwing Axe</b> &nbsp;Secondary attack<br>With a single one-handed axe, the secondary attack throws it spinning and it returns to your hand, hitting on the way back. It counts for Frenzy and the hunt. It also works with a shield.</td></tr>
 </table>
 

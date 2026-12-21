@@ -30,7 +30,7 @@ Stealth assassin: poisons its weapon and appears behind the enemy.
 ## ⚔️ Abilities
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_DrowPoisonIcon.png" width="56" alt=""></td><td><b>Drow Poison</b> &nbsp;<kbd>V</kbd><br>Spends a vial and coats the equipped weapon for 45 s; the dose is released on the next valid hit (missing doesn't spend it). 15 s cooldown (13 s from Eikthyr, 10 s at Deep North). Knives +20% poison. From Moder also bows; from Yagluth a 20% chance to keep the vial; from The Queen <b>Precise Strike</b> from stealth (+20% poison and 20% armor penetration).</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_DrowPoisonIcon.png" width="56" alt=""></td><td><b>Drow Poison</b> &nbsp;<kbd>V</kbd><br>You take a vial from your pouch and run it along the blade (the poison is set when you finish, 1.5 s; you can walk meanwhile). Spends a vial and coats the equipped weapon for 45 s; the dose is released on the next valid hit (missing doesn't spend it). 15 s cooldown (13 s from Eikthyr, 10 s at Deep North). Knives +20% poison. From Moder also bows; from Yagluth a 20% chance to keep the vial; from The Queen <b>Precise Strike</b> from stealth (+20% poison and 20% armor penetration).</td></tr>
 <tr><td width="68" align="center"><img src="../assets/icons/LNE_DrowShadowstepIcon.png" width="56" alt=""></td><td><b>Shadowstep</b> &nbsp;<kbd>H</kbd><br>You melt into shadow and come out behind the enemy you aim at, leaving a trail of dark mist. 15 stamina. With each boss: more range, less cooldown and a stronger ambush; from Bonemass monsters lose you for a moment when you appear. Needs ground and room behind the enemy.</td></tr>
 </table>
 

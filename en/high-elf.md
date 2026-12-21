@@ -43,18 +43,24 @@ Lightning mage: charged projectiles and barriers that also protect the group.
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Arcane Breakdown</b><br>If you empty the reserve you are vulnerable for 4 s and take +10% damage.</td></tr>
 </table>
 
+## 🎲 Minigames and mechanics
+
+<table>
+<tr><td width="68" align="center"><b>✦</b></td><td><b>Arcane Sequence (minigame)</b><br><b>B</b> out of combat (standing, no alert enemies within 12 m): you channel with the orb in your hand and 4 runes (W up, A left, D right, S down; arrows too) light up in a random order you have to repeat; your hand traces each rune. 3 runes at first and up to 7 with bosses, shown faster. <b>Q</b> at any time = quick ritual (+10% Arcane Projectile damage); the whole sequence = complete (+20%); whole with each rune in under 1 s = perfect (+30%). A wrong rune or 3.5 s without input breaks it and you wait 30 s. Costs 20 eitr. The runes last 25 min, and meanwhile the Projectile (and its charge) costs +30% eitr; the Barrier is unchanged. Hold <b>B</b> 1 s to dispel them; they are lost on death. Command <code>lnesecuencia</code>.</td></tr>
+</table>
+
 ## 👑 Boss progression
 
 | # | Boss | What it gains |
 |:-:|---|---|
 | 1 | **Eikthyr** | More reserve and efficiency. |
-| 2 | **The Elder** | Arcane Barrier [H]. |
+| 2 | **The Elder** | Arcane Barrier [H] and a 4-rune Arcane Sequence. |
 | 3 | **Bonemass** | The projectile explodes in an area. |
-| 4 | **Moder** | More reserve and barrier. |
+| 4 | **Moder** | More reserve and barrier; 5-rune Sequence. |
 | 5 | **Yagluth** | Shared barrier and 2 targets. |
-| 6 | **The Queen** | More reserve and barrier. |
+| 6 | **The Queen** | More reserve and barrier; 6-rune Sequence. |
 | 7 | **Fader** | More reserve and barrier. |
-| 8 | **Deep North** | 50 reserve, –20% eitr and a 330 barrier. |
+| 8 | **Deep North** | 50 reserve, –20% eitr, a 330 barrier and a 7-rune Sequence. |
 
 ---
 

@@ -30,7 +30,7 @@ Inmune al frío: arma una armadura de hielo y congela con su aliento.
 ## ⚔️ Habilidades
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_NiflbornHeartIcon.png" width="56" alt=""></td><td><b>Corazón de Niflheim</b> &nbsp;<kbd>V</kbd><br>50 de Escarcha, recarga 16 s: daño de escarcha a 4 m y una <b>Armadura de hielo</b> que absorbe daño (120 al inicio, hasta 400) durante 60 s (hasta 165 s).</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_NiflbornHeartIcon.png" width="56" alt=""></td><td><b>Corazón de Niflheim</b> &nbsp;<kbd>V</kbd><br>Juntas la escarcha en la palma y la sueltas golpeando hacia el suelo. 50 de Escarcha, recarga 16 s: daño de escarcha a 4 m y una <b>Armadura de hielo</b> que absorbe daño (120 al inicio, hasta 400) durante 60 s (hasta 165 s).</td></tr>
 <tr><td width="68" align="center"><img src="../assets/icons/LNE_NiflbornBreathIcon.png" width="56" alt=""></td><td><b>Aliento del invierno</b> &nbsp;<kbd>H</kbd> <i>(mantener)</i> &nbsp;<sub>🔓 El Sabio</sub><br>Canalizas un cono helado de 8 m: gasta 12 de Escarcha por segundo y daña cada 0,35 s.</td></tr>
 </table>
 
@@ -40,6 +40,7 @@ Inmune al frío: arma una armadura de hielo y congela con su aliento.
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Hijo del invierno</b><br>No le hace daño el frío, ni del entorno ni de los ataques. El fuego le hace el doble.</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Escarcha</b><br>Recurso de 0 a 100: se llena de noche (0,6/s), en la montaña (1,8/s), mojado, con frío y congelándose.</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Deshielo</b><br>Si vacías la Escarcha, por 5 s recibes +15% de daño y no generas más.</td></tr>
+<tr><td width="68" align="center"><b>✦</b></td><td><b>Paso de Niflheim</b><br>Al caminar hacia agua profunda, el agua se congela bajo tus pies y caminas encima; agáchate para hundirte y nadar. Gasta 4 de Escarcha por segundo en movimiento (la mitad quieto) y necesitas 10 para empezar; si se acaba, el hielo se quiebra y entras en Deshielo. Ríos y lagos desde el inicio; el mar abierto desde Moder (gasta 40% menos). En Ashlands el agua hierve y no se congela. Comando <code>lnehielo</code>.</td></tr>
 </table>
 
 ## 👑 Progresión por jefes
@@ -49,7 +50,7 @@ Inmune al frío: arma una armadura de hielo y congela con su aliento.
 | 1 | **Eikthyr** | Más Escarcha de noche. |
 | 2 | **El Sabio** | Aliento del invierno [H]. |
 | 3 | **Tuétano** | Reserva más eficiente. |
-| 4 | **Moder** | Más daño. |
+| 4 | **Moder** | Más daño y Paso de Niflheim en el mar abierto. |
 | 5 | **Yagluth** | Escudo más fuerte. |
 | 6 | **La Reina** | Aliento más barato. |
 | 7 | **Fader** | Deshielo más corto. |

@@ -30,7 +30,7 @@ Se cura solo, marca a sus presas, entra en frenesí y lanza hachas que vuelven a
 ## ⚔️ Habilidades
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_TrollFrenzyIcon.png" width="56" alt=""></td><td><b>Frenesí</b> &nbsp;<kbd>H</kbd><br>Se carga a 100 golpeando con arcos, lanzas y hachas. Al usarlo: +15% de velocidad de ataque y –15% de aguante al atacar por 8 s (+0,5 s por jefe). Recarga 35 s.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_TrollFrenzyIcon.png" width="56" alt=""></td><td><b>Frenesí</b> &nbsp;<kbd>H</kbd><br>Se carga a 100 golpeando con arcos, lanzas y hachas. Al usarlo te golpeas el pecho y ruges con los brazos abiertos: +15% de velocidad de ataque y –15% de aguante al atacar por 8 s (+0,5 s por jefe). Recarga 35 s.</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Hacha arrojadiza</b> &nbsp;Ataque secundario<br>Con una sola hacha de una mano, el ataque secundario la lanza girando y vuelve sola a tu mano, golpeando a la vuelta. Cuenta para el frenesí y la cacería. También funciona con escudo.</td></tr>
 </table>
 

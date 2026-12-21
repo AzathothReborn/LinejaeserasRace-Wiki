@@ -30,7 +30,7 @@ Asesino de sigilo: envenena su arma y aparece por la espalda del enemigo.
 ## ⚔️ Habilidades
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_DrowPoisonIcon.png" width="56" alt=""></td><td><b>Veneno drow</b> &nbsp;<kbd>V</kbd><br>Gasta un vial e impregna el arma equipada por 45 s; la dosis sale en el siguiente golpe válido (fallar no la gasta). Recarga 15 s (13 s desde Eikthyr, 10 s en Deep North). Con cuchillo +20% de veneno. Desde Moder también arcos; desde Yagluth 20% de no gastar el vial; desde La Reina <b>Golpe preciso</b> desde sigilo (+20% de veneno y 20% de penetración).</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_DrowPoisonIcon.png" width="56" alt=""></td><td><b>Veneno drow</b> &nbsp;<kbd>V</kbd><br>Sacas un frasco de la bolsa y lo pasas por la hoja (el veneno queda puesto al terminar, 1,5 s; puedes caminar mientras). Gasta un vial e impregna el arma equipada por 45 s; la dosis sale en el siguiente golpe válido (fallar no la gasta). Recarga 15 s (13 s desde Eikthyr, 10 s en Deep North). Con cuchillo +20% de veneno. Desde Moder también arcos; desde Yagluth 20% de no gastar el vial; desde La Reina <b>Golpe preciso</b> desde sigilo (+20% de veneno y 20% de penetración).</td></tr>
 <tr><td width="68" align="center"><img src="../assets/icons/LNE_DrowShadowstepIcon.png" width="56" alt=""></td><td><b>Paso de sombra</b> &nbsp;<kbd>H</kbd><br>Te fundes en la sombra y sales a la espalda del enemigo que apuntas, dejando una estela de niebla oscura. 15 de aguante. Con cada jefe: más alcance, menos recarga y una emboscada más fuerte; desde Tuétano los monstruos te pierden un momento al aparecer. Necesita suelo y espacio detrás del enemigo.</td></tr>
 </table>
 
