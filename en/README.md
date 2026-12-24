@@ -19,6 +19,14 @@ Each race improves with the bosses you defeat yourself (credit is shared with ne
 
 *Your character's exact bonuses and upgrades are shown in the in-game compendium.*
 
+## 🌍 The world
+
+<p align="center"><a href="world.md"><img src="../assets/shots/hero.jpg" width="100%" alt="The world"></a></p>
+
+Besides the lineages, the mod fills the world: the sea floor is alive and there are padlocked chests on land. It all shows up in **worlds you already started**, in the same places for every player, and it is shared: first come, first served. **[See the world page →](world.md)**
+
+[🌊 The sea](world.md#mar) · [🏺 Treasures of the deep](world.md#tesoros) · [🐙 Wildlife and food](world.md#animales) · [🌀 Sea currents](world.md#corrientes) · [🌋 Deep trenches](world.md#fosas) · [🏠 Underwater refuges](world.md#refugios) · [🔒 Padlocked chests](world.md#cofres) · [⌨️ Commands and config](world.md#comandos)
+
 ## 🌲 Valheim races
 
 <p align="center"><img src="../assets/ui/LNE_UI_Category_ValheimNative.jpg" width="100%" alt="Valheim races"></p>

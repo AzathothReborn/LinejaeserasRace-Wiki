@@ -4,7 +4,7 @@
 # <img src="../assets/icons/ElfIcon.png" width="44" align="top" alt=""> High Elf
 
 **Arcane mastery** · Adapted races  
-Lightning mage: charged projectiles and barriers that also protect the group.
+Lightning mage: charged projectiles, barriers that also protect the group and circles to travel together.
 
 ## 📖 Lore
 
@@ -34,7 +34,38 @@ Lightning mage: charged projectiles and barriers that also protect the group.
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Charge and Overcharge</b> &nbsp;<kbd>V</kbd> <i>(hold)</i><br>Hold up to 5 s to charge more damage. Hold it too long and it explodes: you lose 15% of your max health, slightly hurt nearby allies and the cooldown doubles.</td></tr>
 <tr><td width="68" align="center"><img src="../assets/icons/LNE_HighElfArcaneBarrierIcon_Framed.png" width="56" alt=""></td><td><b>Arcane Barrier</b> &nbsp;<kbd>H</kbd> &nbsp;<sub>🔓 The Elder</sub><br>24 eitr, 24 s cooldown. Absorbs damage until its strength runs out (110 when unlocked, 330 at max) for 60 s (+20 s per boss, max 180 s).</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Shared Protection</b> &nbsp;<kbd>H</kbd> &nbsp;<sub>🔓 Yagluth</sub><br>The barrier also covers allies within 8 m, at 65% strength. Party and guild get it with PvP on; others if both have PvP off.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_HighElfArcaneTravelIcon_Framed.png" width="56" alt=""></td><td><b>Arcane Travel</b> &nbsp;<kbd>N</kbd> &nbsp;<sub>🔓 The Elder</sub><br>You channel standing still and return to your bed (or to the starting stones if you have none). You need solid ground and no alert enemies within 12 m. Moving, attacking or taking damage stops it at no cost, though the Barrier can absorb the hits. On departure you pay 70% of your max eitr. Each boss makes you channel faster, wait less and carry more materials.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_HighElfArcaneTravelIcon_Framed.png" width="56" alt=""></td><td><b>Travel Circle</b> &nbsp;<kbd>N</kbd> <i>(hold)</i> &nbsp;<sub>🔓 Moder</sub><br>You open an 8 m circle and take the others with you, even with enemies nearby. Your group and guild always go; anyone else accepts with <b>E</b>. Tamed animals go too if they follow you or an ally who travels. It costs 90% of your max eitr and leaves you unable to use magic for 30 s on arrival.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_HighElfArcaneTravelIcon_Framed.png" width="56" alt=""></td><td><b>Map Travel</b> &nbsp;<kbd>M</kbd> + <kbd>N</kbd> &nbsp;<sub>🔓 The Queen</sub><br>With the map open, point at a place and tap <b>N</b> to go alone, or hold <b>N</b> to take your group. Only to places you explored yourself, on solid ground, more than 100 m away from boss altars and outside other players' wards.</td></tr>
 </table>
+
+<p align="center"><img src="../assets/shots/circulo_viaje.jpg" width="100%" alt="The Travel Circle: the elf channels and the naga has accepted to go"><br><sub>The Travel Circle: the elf channels and the naga has accepted to go</sub></p>
+
+### 🌀 Travel, boss by boss
+
+| Boss | Channel | Wait: to your bed | Wait: circle | Wait: map | Material you can now carry |
+|---|---|---|---|---|---|
+| **The Elder** | 12 s | 40 min | — | — | copper, tin and bronze |
+| **Bonemass** | 11 s | 35 min | — | — | iron |
+| **Moder** | 10 s | 30 min | 40 min | — | silver and dragon eggs |
+| **Yagluth** | 9 s | 25 min | 35 min | — | black metal |
+| **The Queen** | 8 s | 20 min | 30 min | 90 min | dvergr machinery |
+| **Fader** | 7 s | 15 min | 25 min | 60 min | flametal, charred cogwheels and Hildir's chests |
+| **Deep North** | 6 s | 12 min | 20 min | 45 min | everything else, such as gold |
+
+*Every trip shares the same cooldown, which is saved per world and shortens when you sleep. Travelling with materials that portals refuse doubles it, and anyone carrying one the elf hasn't unlocked yet stays behind. If the world doesn't allow portals, there are no trips either. Command `lneviaje`.*
+
+### 🌀 Who the circle drags along
+
+| Who is inside | What happens |
+|---|---|
+| **Your group and your guild** | always go |
+| **Other players** | go if they accept with E |
+| **Players with PvP on, like you, and no group or guild in common** | dragged along until you defeat The Queen |
+| **The 4 closest monsters** | dragged along until you defeat Yagluth |
+| **Bosses** | never |
+
+*The color tells you: violet, the circle can still drag enemies along; blue, you control it.*
 
 ## ✨ Passives
 
@@ -54,13 +85,13 @@ Lightning mage: charged projectiles and barriers that also protect the group.
 | # | Boss | What it gains |
 |:-:|---|---|
 | 1 | **Eikthyr** | More reserve and efficiency. |
-| 2 | **The Elder** | Arcane Barrier [H] and a 4-rune Arcane Sequence. |
+| 2 | **The Elder** | Arcane Barrier [H], Arcane Travel [N] and a 4-rune Sequence. |
 | 3 | **Bonemass** | The projectile explodes in an area. |
-| 4 | **Moder** | More reserve and barrier; 5-rune Sequence. |
-| 5 | **Yagluth** | Shared barrier and 2 targets. |
-| 6 | **The Queen** | More reserve and barrier; 6-rune Sequence. |
-| 7 | **Fader** | More reserve and barrier. |
-| 8 | **Deep North** | 50 reserve, –20% eitr, a 330 barrier and a 7-rune Sequence. |
+| 4 | **Moder** | Travel Circle [N hold], more reserve and barrier; 5-rune Sequence. |
+| 5 | **Yagluth** | Shared barrier, 2 targets and the circle no longer drags monsters. |
+| 6 | **The Queen** | Map Travel, the circle no longer drags enemy players; 6-rune Sequence. |
+| 7 | **Fader** | More reserve and barrier; Map Travel every 60 min. |
+| 8 | **Deep North** | 50 reserve, –20% eitr, a 330 barrier, a 7-rune Sequence and you travel with any material. |
 
 ---
 

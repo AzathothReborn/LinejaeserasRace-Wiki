@@ -42,8 +42,10 @@ Huele el oro, roba a las criaturas, saca más monedas y fuerza cerraduras.
 ## 🎲 Minijuegos y mecánicas
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_GanzuaPlataIcon.png" width="56" alt=""></td><td><b>Ganzúas (minijuego)</b><br>6 ganzúas, de peor a mejor: bronce (banco de trabajo), hierro, plata y metal negro (forja), caparazón y flametal (forja negra); cada receta da 5 y se apilan de a 50. Mira una puerta con cerradura sin tener la llave (criptas del pantano, la puerta de la Reina...) y fija cada pin con <b>E / clic</b> cuando la marca pasa por la zona dorada. La zona crece con Sigilo, jefes y mejor ganzúa, y se achica en biomas difíciles. Cada fallo puede romper la ganzúa (al tercero se rompe sí o sí), hace ruido y puede traer un bicho. También abre los portones de las fortalezas de Ashlands, un nivel más difícil. Comando <code>lneganzua</code>.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_GanzuaPlataIcon.png" width="56" alt=""></td><td><b>Ganzúas (minijuego)</b><br>6 ganzúas, de peor a mejor: bronce (banco de trabajo), hierro, plata y metal negro (forja), caparazón y flametal (forja negra); cada receta da 5 y se apilan de a 50. Mira una puerta con cerradura sin tener la llave (criptas del pantano, la puerta de la Reina...) y fija cada pin con <b>E / clic</b> cuando la marca pasa por la zona dorada. La zona crece con Sigilo, jefes y mejor ganzúa, y se achica en biomas difíciles. Cada fallo puede romper la ganzúa (al tercero se rompe sí o sí), hace ruido y puede traer un bicho. También abre los portones de las fortalezas de Ashlands, un nivel más difícil, y los <b>cofres con candado</b> que hay por el mundo: ves qué trampa tienen y te llevas todo el botín sin que salte. Comandos <code>lneganzua</code> y <code>lnecofre</code>.</td></tr>
 </table>
+
+> 🌍 Los cofres con candado, sus trampas y su botín están en la página del mundo. **[El mundo →](world.md#cofres)**
 
 ## 👑 Progresión por jefes
 

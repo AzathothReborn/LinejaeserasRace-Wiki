@@ -40,12 +40,24 @@ Water warrior: swims tirelessly, dives, slows enemies with slime and fights best
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Dive</b> &nbsp;<kbd>Ctrl</kbd> + <kbd>C</kbd> <i>(hold)</i><br>In water, hold to dive down to 60 m (never below the sea floor); <b>Space</b> to rise and <b>Shift</b> to swim 1.6× faster. There is sea fog under water.</td></tr>
 </table>
 
+<p align="center"><img src="../assets/shots/canto.jpg" width="100%" alt="The Abyssal Song pointing at a wreck 35 m away"><br><sub>The Abyssal Song pointing at a wreck 35 m away</sub></p>
+
 ## ✨ Passives
 
 <table>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Viscosity</b><br>Its own resource. Fills at 0.3/s when dry, 1.2/s when wet or in rain, 1.5/s in the swamp and 3/s in water.</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Child of the Abyss</b><br>Swims faster (×1.75) without spending stamina; when wet it gains +4% speed and +5% damage for 3 s. Eats raw fish and meat (each fish feeds differently and gives 15 Viscosity) and, while swimming, catches fish passing within 1.6 m.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_CantoAbisalHud.png" width="56" alt=""></td><td><b>Abyssal Song</b><br>While diving, every 6 s a pulse marks on the top compass the nearest wreck (up to 40 m, +5 m per boss) and the oysters (up to 15 m, +2 m per boss). If nothing is that close, it stays silent.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_EnsaladaAlgasIcon.png" width="56" alt=""></td><td><b>Seaweed Salad</b><br>Its own recipe, in the cauldron: 4 fresh seaweed and 1 perch. Gives 20 health and 50 stamina for 25 min, and meanwhile you swim 20% faster and recover 50% more stamina in the water.</td></tr>
 </table>
+
+## 🎲 Minigames and mechanics
+
+<table>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_PerlaNegraIcon.png" width="56" alt=""></td><td><b>Opening oysters (minigame)</b><br>Pick up oysters between 1.5 and 10 m and open them with a knife: three well-timed cuts, or the pearl breaks. A black pearl shows up 8% of the time, +1% per boss, and twice as often if it's perfect.</td></tr>
+</table>
+
+> 🌍 Wrecks, oysters, currents, trenches and air-filled refuges: everything under water is on the world page. **[The world →](world.md#mar)**
 
 ## 👑 Boss progression
 

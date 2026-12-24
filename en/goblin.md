@@ -42,8 +42,10 @@ Smells gold, pickpockets creatures, gets more coins and picks locks.
 ## 🎲 Minigames and mechanics
 
 <table>
-<tr><td width="68" align="center"><img src="../assets/icons/LNE_GanzuaPlataIcon.png" width="56" alt=""></td><td><b>Lockpicks (minigame)</b><br>6 lockpicks, worst to best: bronze (workbench), iron, silver and black metal (forge), carapace and flametal (black forge); each recipe makes 5 and they stack to 50. Look at a locked door without its key (swamp crypts, the Queen's door...) and set each pin with <b>E / click</b> as the mark crosses the golden zone. The zone grows with Sneak, bosses and a better pick, and shrinks in harder biomes. Each miss can break the pick (the third always does), makes noise and may draw a creature. It also opens Ashlands fortress gates, one level harder. Command <code>lneganzua</code>.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_GanzuaPlataIcon.png" width="56" alt=""></td><td><b>Lockpicks (minigame)</b><br>6 lockpicks, worst to best: bronze (workbench), iron, silver and black metal (forge), carapace and flametal (black forge); each recipe makes 5 and they stack to 50. Look at a locked door without its key (swamp crypts, the Queen's door...) and set each pin with <b>E / click</b> as the mark crosses the golden zone. The zone grows with Sneak, bosses and a better pick, and shrinks in harder biomes. Each miss can break the pick (the third always does), makes noise and may draw a creature. It also opens Ashlands fortress gates, one level harder, and the <b>padlocked chests</b> found around the world: you see which trap they carry and take all the loot without setting it off. Commands <code>lneganzua</code> and <code>lnecofre</code>.</td></tr>
 </table>
+
+> 🌍 Padlocked chests, their traps and their loot are on the world page. **[The world →](world.md#cofres)**
 
 ## 👑 Boss progression
 

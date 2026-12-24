@@ -40,12 +40,24 @@ Guerrero del agua: nada sin cansarse, bucea, frena con baba y pelea mejor en su 
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Bucear</b> &nbsp;<kbd>Ctrl</kbd> + <kbd>C</kbd> <i>(mantener)</i><br>En el agua, mantén para bajar hasta 60 m (nunca bajo el fondo); <b>Espacio</b> para subir y <b>Shift</b> para nadar 1,6× más rápido. Bajo el agua hay niebla marina.</td></tr>
 </table>
 
+<p align="center"><img src="../assets/shots/canto.jpg" width="100%" alt="El Canto abisal marcando un naufragio a 35 m"><br><sub>El Canto abisal marcando un naufragio a 35 m</sub></p>
+
 ## ✨ Pasivas
 
 <table>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Viscosidad</b><br>Recurso propio. Se llena 0,3/s en seco, 1,2/s mojado o con lluvia, 1,5/s en el pantano y 3/s dentro del agua.</td></tr>
 <tr><td width="68" align="center"><b>✦</b></td><td><b>Hijo del abismo</b><br>Nada más rápido (×1,75) y sin gastar aguante; mojado gana +4% de velocidad y +5% de daño por 3 s. Come pescado y carne cruda (cada pez alimenta distinto y da 15 de Viscosidad) y, nadando, atrapa los peces que pasan a 1,6 m.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_CantoAbisalHud.png" width="56" alt=""></td><td><b>Canto abisal</b><br>Buceando, cada 6 s un pulso marca en la brújula de arriba el naufragio más cercano (hasta 40 m, +5 m por jefe) y las ostras (hasta 15 m, +2 m por jefe). Si no hay nada tan cerca, no suena.</td></tr>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_EnsaladaAlgasIcon.png" width="56" alt=""></td><td><b>Ensalada de algas</b><br>Receta propia, en el caldero: 4 algas frescas y 1 perca. Da 20 de vida y 50 de aguante por 25 min, y mientras tanto nadas 20% más rápido y recuperas 50% más aguante en el agua.</td></tr>
 </table>
+
+## 🎲 Minijuegos y mecánicas
+
+<table>
+<tr><td width="68" align="center"><img src="../assets/icons/LNE_PerlaNegraIcon.png" width="56" alt=""></td><td><b>Abrir ostras (minijuego)</b><br>Recoge ostras entre 1,5 y 10 m y ábrelas con un cuchillo: tres cortes a tiempo, o la perla se rompe. La perla negra sale un 8% de las veces, +1% por jefe, y el doble si es perfecta.</td></tr>
+</table>
+
+> 🌍 Naufragios, ostras, corrientes, fosas y refugios con aire: todo lo que hay bajo el agua está en la página del mundo. **[El mundo →](world.md#mar)**
 
 ## 👑 Progresión por jefes
 

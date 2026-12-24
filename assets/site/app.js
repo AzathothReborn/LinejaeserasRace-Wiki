@@ -5,7 +5,8 @@
 
   var I18N = {
     es: {
-      navHome: "Inicio", navRaces: "Razas", navCompare: "Comparar",
+      navHome: "Inicio", navRaces: "Razas", navWorld: "Mundo", navCompare: "Comparar",
+      worldGo: "Explorar el mundo", worldMore: "Más allá de las razas", worldMoreSub: "lo que el mod agrega para todos",
       footNote: "Valores predeterminados del mod. Cada servidor puede cambiarlos en su configuración; el compendio del juego muestra los valores reales de tu personaje.",
       footMade: "Mod por", footGet: "Descarga el mod en", visits: "visitas", dlTitle: "Descargar",
       catValheim: "Razas de Valheim", catAdapted: "Razas adaptadas", catDev: "En desarrollo",
@@ -31,7 +32,8 @@
       prev: "Anterior", next: "Siguiente", devNote: "Este linaje todavía está en desarrollo."
     },
     en: {
-      navHome: "Home", navRaces: "Races", navCompare: "Compare",
+      navHome: "Home", navRaces: "Races", navWorld: "World", navCompare: "Compare",
+      worldGo: "Explore the world", worldMore: "Beyond the races", worldMoreSub: "what the mod adds for everyone",
       footNote: "Default mod values. Each server can change them in its config; the in-game compendium shows your character's real values.",
       footMade: "Mod by", footGet: "Get the mod on", visits: "visits", dlTitle: "Download",
       catValheim: "Valheim races", catAdapted: "Adapted races", catDev: "In development",
@@ -90,7 +92,7 @@
   var lastPath = null, gcTries = 0;
   function pagePath() {
     var p = location.hash.replace(/^#\/?/, "").split("/");
-    var key = p[0] === "race" && p[1] ? "race/" + p[1] : (p[0] === "compare" ? "compare" : "");
+    var key = p[0] === "race" && p[1] ? "race/" + p[1] : (p[0] === "compare" || p[0] === "world" ? p[0] : "");
     return location.pathname + "#/" + key;
   }
   function track() {
@@ -145,6 +147,12 @@
           "<span>" + esc(L(e).name) + '<span class="sub">' + esc(subLabel(e)) + "</span></span></a>";
       });
     });
+    if (D.world) {
+      html += "<h4>" + esc(L(D.world).title) + "</h4>";
+      L(D.world).sections.forEach(function (s) {
+        html += '<a class="wl" href="#/world/' + s.id + '" style="--c:var(--sea)"><span class="ph em">' + s.emoji + "</span><span>" + esc(s.title) + "</span></a>";
+      });
+    }
     var c = document.getElementById("codex");
     c.innerHTML = html;
     var on = c.querySelector("a.on");
@@ -170,6 +178,12 @@
       });
       h += "</div>";
     });
+    if (D.world) {
+      var w = L(D.world);
+      h += '<div class="sec-title"><h2>' + t("worldMore") + "</h2><small>" + t("worldMoreSub") + '</small></div><a class="wbanner" href="#/world">' +
+        (D.world.hero ? '<img src="' + D.world.hero + '" alt="" loading="lazy">' : "") + "<div><h3>" + esc(w.title) + "</h3><p>" + w.sections.filter(function (s) { return s.id !== "comandos"; }).map(function (s) { return s.emoji + " " + esc(s.title); }).join(" · ") +
+        '</p><span class="go">' + t("worldGo") + " →</span></div></a>";
+    }
     h += '<hr class="rule"><div class="steps">' +
       ["1", "2", "3"].map(function (n) { return '<div class="card"><h3>' + t("how" + n + "t") + "</h3><p>" + t("how" + n) + "</p></div>"; }).join("") + "</div>";
     h += '<div class="sec-title"><h2>' + t("bossesTitle") + "</h2><small>" + t("bossesSub") + '</small></div><div class="bosses">' +
@@ -203,9 +217,21 @@
     return s;
   }
   var LOCK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 7V5a3 3 0 0 1 6 0h-2a1 1 0 0 0-2 0v2h5a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/></svg>';
+  function figs(list) {
+    if (!list || !list.length) return "";
+    return '<div class="figs n' + Math.min(list.length, 3) + '">' + list.map(function (s) {
+      return '<figure><a href="' + s.src + '" target="_blank" rel="noopener"><img src="' + s.src + '" alt="' + esc(s.cap) + '" loading="lazy"></a><figcaption>' + esc(s.cap) + "</figcaption></figure>";
+    }).join("") + "</div>";
+  }
+  function dataTable(x) {
+    if (!x) return "";
+    return '<div class="tablewrap"><table class="info' + (x.head.length > 3 ? " wide" : "") + '"><thead><tr>' + x.head.map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      x.rows.map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + c + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>" +
+      (x.note ? '<p class="legend">' + x.note + "</p>" : "");
+  }
   function abCards(list, mini) {
-    return '<div class="abil">' + list.map(function (a) {
-      var ic = a.icon ? '<img class="aic" src="assets/icons/' + a.icon + '" alt="" loading="lazy">' : '<span class="aic ph" style="--c:var(--rc)">✦</span>';
+    return '<div class="abil' + (list.length === 3 && list[0].emoji ? " n3" : "") + '">' + list.map(function (a) {
+      var ic = a.icon ? '<img class="aic" src="assets/icons/' + a.icon + '" alt="" loading="lazy">' : '<span class="aic ph" style="--c:var(--rc)">' + (a.emoji || "✦") + "</span>";
       var meta = [];
       if (mini) meta.push('<span class="badge">' + t("minigame") + "</span>");
       if (a.key) meta.push(keyHtml(a.key));
@@ -269,8 +295,11 @@
     } else if (tab === "abil") {
       h += '<div class="sec-title" style="margin-top:6px"><h2>' + t("abilities") + "</h2></div>";
       h += x.abilities.length ? abCards(x.abilities) : '<p class="empty">' + t("noAbil") + "</p>";
+      h += figs(x.shots);
+      (x.tables || []).forEach(function (tb) { h += '<div class="sec-title"><h2>' + esc(tb.title) + "</h2></div>" + dataTable(tb); });
       if (x.passives.length) h += '<div class="sec-title"><h2>' + t("passives") + "</h2></div>" + abCards(x.passives);
       if (x.mechanics.length) h += '<div class="sec-title"><h2>' + t("mechanics") + "</h2></div>" + abCards(x.mechanics, true);
+      if (x.see) h += '<div class="notice" style="margin-left:0;margin-right:0">🌍 ' + esc(x.see.text) + ' <a href="#/world/' + x.see.id + '">' + t("worldGo") + " →</a></div>";
     } else if (tab === "prog") {
       h += '<div class="sec-title" style="margin-top:6px"><h2>' + t("prog") + '</h2></div><ol class="timeline">' +
         D.bosses[lang].map(function (b, i) { return '<li><div class="n">' + (i + 1) + "</div><div><b>" + esc(b) + "</b><span>" + esc(x.progression[i]) + "</span></div></li>"; }).join("") + "</ol>";
@@ -290,6 +319,26 @@
     Array.prototype.forEach.call(document.querySelectorAll(".tabs button"), function (b) {
       b.addEventListener("click", function () { renderRace(id, b.getAttribute("data-tab")); history.replaceState(null, "", "#/race/" + id + "/" + b.getAttribute("data-tab")); });
     });
+  }
+
+  // ------------------------------------------------------------------ world
+  function renderWorld(section) {
+    var w = L(D.world), h = '<article class="race world" style="--c:var(--sea)">';
+    h += '<section class="hero-home wh">' + (D.world.hero ? '<div class="strip"><img src="' + D.world.hero + '" alt=""></div>' : "") + '<div class="txt"><h1>' + esc(w.title) + "</h1><p>" + esc(w.tag) + "</p></div></section>";
+    h += '<p class="role" style="margin-left:0">' + w.intro + "</p>";
+    h += '<nav class="jump">' + w.sections.map(function (s) { return '<a href="#/world/' + s.id + '">' + s.emoji + " " + esc(s.title) + "</a>"; }).join("") + "</nav>";
+    w.sections.forEach(function (s) {
+      h += '<section id="w-' + s.id + '" class="wsec"><div class="sec-title"><h2>' + s.emoji + " " + esc(s.title) + "</h2>" + (s.sub ? "<small>" + esc(s.sub) + "</small>" : "") + "</div>";
+      if (s.intro) h += '<p class="wintro">' + s.intro + "</p>";
+      if (s.cards.length) h += abCards(s.cards);
+      h += figs(s.shots) + dataTable(s.table) + "</section>";
+    });
+    h += "</article>";
+    setView(h);
+    renderCodex(null);
+    var el = section && document.getElementById("w-" + section);
+    if (el) setTimeout(function () { el.scrollIntoView({ block: "start" }); }, 60);
+    return !!el;
   }
 
   // ------------------------------------------------------------------ compare
@@ -354,6 +403,7 @@
     var navOn = "home";
     if (parts[0] === "race" && BY[parts[1]]) { renderRace(parts[1], parts[2]); navOn = "race"; }
     else if (BY[parts[0]]) { renderRace(parts[0]); navOn = "race"; }
+    else if (parts[0] === "world" && D.world) { if (renderWorld(parts[1])) scroll = false; navOn = "world"; }
     else if (parts[0] === "compare") { renderCompare(); navOn = "compare"; }
     else renderHome();
     var a = document.querySelector('[data-nav="' + navOn + '"]'); if (a) a.classList.add("on");

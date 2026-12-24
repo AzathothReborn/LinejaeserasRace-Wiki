@@ -19,6 +19,14 @@ Cada raza mejora con los jefes que derrotas tú mismo (el crédito se comparte c
 
 *Los bonos y mejoras exactos de tu personaje se ven en el compendio del juego.*
 
+## 🌍 El mundo
+
+<p align="center"><a href="world.md"><img src="../assets/shots/hero.jpg" width="100%" alt="El mundo"></a></p>
+
+Además de los linajes, el mod llena el mundo: el fondo del mar está vivo y en tierra hay cofres con candado. Todo aparece también en **mundos ya empezados**, en los mismos lugares para todos los jugadores, y es compartido: el primero que llega se lo lleva. **[Ver la página del mundo →](world.md)**
+
+[🌊 El mar](world.md#mar) · [🏺 Tesoros del fondo](world.md#tesoros) · [🐙 Animales y comida](world.md#animales) · [🌀 Corrientes marinas](world.md#corrientes) · [🌋 Fosas profundas](world.md#fosas) · [🏠 Refugios submarinos](world.md#refugios) · [🔒 Cofres con candado](world.md#cofres) · [⌨️ Comandos y configuración](world.md#comandos)
+
 ## 🌲 Razas de Valheim
 
 <p align="center"><img src="../assets/ui/LNE_UI_Category_ValheimNative.jpg" width="100%" alt="Razas de Valheim"></p>
